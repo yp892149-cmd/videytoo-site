@@ -1,0 +1,4 @@
+# Google AdSense ads.txt
+# Ganti pub-0000000000000000 dengan Publisher ID resmi Anda SETELAH akun Google AdSense disetujui.
+# Contoh format resmi:
+# google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0

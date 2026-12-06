@@ -1,0 +1,8 @@
+{
+  "name": "VIDEYTOO",
+  "description": "Platform berbagi dan streaming video modern berbahasa Indonesia dengan manajemen admin, unggah video HD, statistik penayangan, dan dukungan integrasi Supabase serta Google AdSense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
